@@ -1,16 +1,27 @@
-# React + Vite
+React PMBlog Application
+📌Project Overview
+This project is a React-based Blog Application developed as an assignment to understand how modern web applications are built using React. The application allows users to view blogs, read full blog content, and explore featured blogs in a clean and user-friendly interface.
+The project focuses on component-based architecture, efficient data fetching, and smooth navigation, making it a practical example of a real-world frontend application.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎯 Objectives of the Assignment
+To understand the structure of a React application
+To implement blog listing and blog detail views
+To learn routing and navigation between pages
+To fetch and manage API data efficiently
+To design a responsive and attractive UI
 
-Currently, two official plugins are available:
+✨ Key Features
+ Display all blogs in an organized layout
+ Featured Blogs section for highlighted content
+ Detailed blog view for reading full articles
+ User authentication (Login & Logout)
+Fast data fetching using React Query
+Responsive and modern UI with Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠 Technologies Used
+React.js – Frontend library
+React Router – Page navigation
+React Query – Server state management
+Tailwind CSS – Styling and responsiveness
+Vite – Fast development build tool
+Developed By:Prasad Magdum
